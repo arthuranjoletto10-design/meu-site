@@ -9,3 +9,6 @@ body {
   margin: 0 auto;
 }
 h1 { color: #1f5f5b; margin-bottom: 1rem; }
+nav { margin-bottom: 2rem; }
+nav a { color: #1f5f5b; font-weight: 600; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
