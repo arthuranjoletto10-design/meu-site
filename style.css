@@ -18,3 +18,9 @@ button {
   font-size: 1rem; cursor: pointer;
 }
 button:hover { background: #164744; }
+footer { margin-top: 3rem; font-size: .85rem; color: #777; }
+@media (prefers-color-scheme: dark) {
+  body { background: #1c1f1f; color: #e8e6e1; }
+  h1, nav a { color: #7cc4bd; }
+  button { background: #3a8f88; }
+}
